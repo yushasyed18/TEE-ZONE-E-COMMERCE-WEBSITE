@@ -8,6 +8,10 @@
     z-index: 1000;
 }   */
 
+.header{
+    box-shadow: 5.75px 2px 10px rgba(171, 190, 209, 0.4);
+}
+
 html{
     scroll-behavior: smooth;
 }
