@@ -75,6 +75,20 @@ html{
     font-weight: bold;
 }
 
+.whatsapp{
+    width: 36px;
+    /* height: 40px; */
+    position: fixed;
+    right: 10px;
+    bottom: 20px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.whatsapp img{
+    width: 100%;
+}
+
 @media (max-width: 991px) { 
     .search-box {
         width: 550px;
